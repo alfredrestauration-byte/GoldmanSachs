@@ -1,0 +1,13 @@
+oauth2client==4.1.3
+pandas==2.2.3  # or the version you need
+numpy
+httpx
+instructor
+pydantic
+tqdm
+bigquery
+google-cloud-bigquery
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+pyarrow
